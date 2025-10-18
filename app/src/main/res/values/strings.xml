@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">baitapgiuaky</string>
+    <string name="login_button">Đăng nhập</string>
+    <string name="username_label">Tài khoản</string>
+    <string name="password_label">Mật khẩu</string>
+
+</resources>
